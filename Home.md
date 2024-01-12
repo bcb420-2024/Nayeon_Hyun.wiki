@@ -12,6 +12,8 @@ I can be reached at nayeon.hyun@mail.utoronto.ca
 
 # Journal Entries
 
+[[User:hyunnaye/Journal]
+
 
 
 
