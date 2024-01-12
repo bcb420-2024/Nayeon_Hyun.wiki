@@ -10,4 +10,11 @@ While I attend school part-time, I am also a full time software developer at the
 
 I can be reached at nayeon.hyun@mail.utoronto.ca
 
+# Journal Entries
+
+
+# Copyright
+
+{{CC-BY}}
+
 
