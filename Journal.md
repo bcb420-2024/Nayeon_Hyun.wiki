@@ -1,6 +1,6 @@
 Nayeon's BCB420 Course Journal
 
-# Course Journal Setup
+# General Course Prep
 
 Steps I took to set up my wiki and course journal
 1. Created an issue with my name and GitHub account
@@ -9,3 +9,6 @@ Steps I took to set up my wiki and course journal
 4. Created a footer for the licensing information
 5. Made my course journal page and insights page and added their links in [my student wiki](https://github.com/bcb420-2024/Nayeon_Hyun/wiki)
 6. Added links to my repo and main wiki to the [main wiki page](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki)
+
+# R Basics
+
