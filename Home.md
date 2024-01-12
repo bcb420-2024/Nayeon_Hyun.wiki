@@ -13,8 +13,6 @@ I can be reached at nayeon.hyun@mail.utoronto.ca
 # Journal Entries
 
 
-# Copyright
 
-This copyrighted work is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1)
 
 
