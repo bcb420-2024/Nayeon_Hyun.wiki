@@ -12,7 +12,7 @@ I can be reached at nayeon.hyun@mail.utoronto.ca
 
 # Journal Entries
 
-[[User:hyunnaye/Journal]
+https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Course-Journal
 
 
 
