@@ -12,3 +12,12 @@ Steps I took to set up my wiki and course journal
 
 # R Basics
 
+Steps and things I learned from the R Basics unit
+
+1. I already had R and Rstudio downloaded so skipped the installation step on my laptop.
+2. Installed Docker on my Mac
+3. Installed and ran the provided base Rstudio image for docker for setup
+4. Logged in using the password I set up.
+5. Ran R commands and tested that it works smoothly.
+
+
