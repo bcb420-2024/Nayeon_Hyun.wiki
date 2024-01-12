@@ -14,6 +14,11 @@ I can be reached at nayeon.hyun@mail.utoronto.ca
 
 [Course Journal](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Course-Journal)
 
+# Insights
+
+[Insights](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Insights)
+
+
 
 
 
