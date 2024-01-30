@@ -20,4 +20,15 @@ Steps and things I learned from the R Basics unit
 4. Logged in using the password I set up.
 5. Ran R commands and tested that it works smoothly.
 
+# Assignment 1
+
+GEO Link for Dataset: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235508
+Citation: 
+
+Lien HJT, Pedersen TT, Jakobsen B, Flatberg A et al. Single-cell resolution of longitudinal blood transcriptome profiles in rheumatoid arthritis, systemic lupus erythematosus and healthy control pregnancies. Ann Rheum Dis 2023 Nov 30. PMID: [38049980](https://www.ncbi.nlm.nih.gov/pubmed/38049980)
+
+Notes while reading paper
+
+
+ 
 
