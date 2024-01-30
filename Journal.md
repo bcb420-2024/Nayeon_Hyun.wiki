@@ -27,7 +27,10 @@ Citation:
 
 Lien HJT, Pedersen TT, Jakobsen B, Flatberg A et al. Single-cell resolution of longitudinal blood transcriptome profiles in rheumatoid arthritis, systemic lupus erythematosus and healthy control pregnancies. Ann Rheum Dis 2023 Nov 30. PMID: [38049980](https://www.ncbi.nlm.nih.gov/pubmed/38049980)
 
-Notes while reading paper
+Notes while reading paper:
+
+335 whole blood samples - 84 RA, SLE, and healthy controls before pregnancy, at each trimester, 6 weeks, 6 months, and 12 months postpartum
+
 
 
  
