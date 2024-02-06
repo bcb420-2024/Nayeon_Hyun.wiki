@@ -20,7 +20,9 @@ Steps and things I learned from the R Basics unit
 4. Logged in using the password I set up.
 5. Ran R commands and tested that it works smoothly.
 
-# Assignment 1
+# Assignment 1 (Dataset Selection)
+
+First Dataset (Turned out to be too large and couldn't find RNA-seq data..):
 
 GEO Link for Dataset: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235508
 Citation: 
@@ -30,6 +32,16 @@ Lien HJT, Pedersen TT, Jakobsen B, Flatberg A et al. Single-cell resolution of l
 Notes while reading paper:
 
 335 whole blood samples - 84 RA, SLE, and healthy controls before pregnancy, at each trimester, 6 weeks, 6 months, and 12 months postpartum
+
+
+Changed to this dataset with 8 samples
+
+GEO Link for Dataset: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196900
+Citation: Roy S, Zhao Y, Yuan YC, Goel A. Metformin and ICG-001 Act Synergistically to Abrogate Cancer Stem Cells-Mediated Chemoresistance in Colorectal Cancer by Promoting Apoptosis and Autophagy. Cancers (Basel) 2022 Mar 2;14(5). PMID: [35267590](https://www.ncbi.nlm.nih.gov/pubmed/35267590)
+
+Notes while reading paper:
+
+8 samples, suggests metformin and ICG-001 can be used as part of a therapeutic strategy to overcome therapeutic resistance (mediated by 5FU) in colorectal cancer
 
 
 
