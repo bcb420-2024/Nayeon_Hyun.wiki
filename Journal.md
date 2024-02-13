@@ -62,4 +62,6 @@ More than half the genes were filtered out when I filtered out rows with low cou
 
 In order to do TMM normalisation, I had to restructure the metadata to get relevant treatment groups. Thus I added a column in the metadata and placed values such as "Patient-unstim" to group samples together. Also, for future use, I added another column `CountMatrix_colname` in the metadata to link the metadata with the count matrix's column names as they were different syntax.
  
-
+For the references, here were my steps:
+1. Search paper on Google Scholar to get the bibTex for my .bib file.
+2. For the packages, ran `citation("package_name")` in R to get the title of the paper to search on Google Scholar
