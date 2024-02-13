@@ -59,5 +59,7 @@ When filtering out the dataset, there were null values so those had to be remove
 `any(is.na(countMatrix))` returned to `TRUE`. So I used `na.omit(countMatrix)` to filter out the rows with null values.
 
 More than half the genes were filtered out when I filtered out rows with low counts. This dataset there are 3 control samples so the rows with at least 3 samples have expression counts greater than 1cpm (counts per million) were removed. This brought our original 26364 rows to 12925 rows.
+
+In order to do TMM normalisation, I had to restructure the metadata to get relevant treatment groups. Thus I added a column in the metadata and placed values such as "Patient-unstim" to group samples together.
  
 
