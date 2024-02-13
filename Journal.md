@@ -53,7 +53,11 @@ Steps to download data in RStudio:
 
 - used the `GEOquery` package and its `GEOquery` function to get the metadata. Then, got the download url for the raw counts to download using `fread` function
 
+Dataset filtering:
+
 When filtering out the dataset, there were null values so those had to be removed.
 `any(is.na(countMatrix))` returned to `TRUE`. So I used `na.omit(countMatrix)` to filter out the rows with null values.
+
+More than half the genes were filtered out when I filtered out rows with low counts. This dataset there are 3 control samples so the rows with at least 3 samples have expression counts greater than 1cpm (counts per million) were removed. This brought our original 26364 rows to 12925 rows.
  
 
