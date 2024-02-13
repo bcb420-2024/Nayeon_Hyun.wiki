@@ -53,5 +53,7 @@ Steps to download data in RStudio:
 
 - used the `GEOquery` package and its `GEOquery` function to get the metadata. Then, got the download url for the raw counts to download using `fread` function
 
+When filtering out the dataset, there were null values so those had to be removed.
+`any(is.na(countMatrix))` returned to `TRUE`. So I used `na.omit(countMatrix)` to filter out the rows with null values.
  
 
