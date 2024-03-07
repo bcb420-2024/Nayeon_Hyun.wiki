@@ -65,3 +65,17 @@ In order to do TMM normalisation, I had to restructure the metadata to get relev
 For the references, here were my steps:
 1. Search paper on Google Scholar to get the bibTex for my .bib file.
 2. For the packages, ran `citation("package_name")` in R to get the title of the paper to search on Google Scholar
+
+# Homework assignment (Journal entry) - G:Profiler
+
+Steps:
+1. Download the genelist txt file and run the G:Profiler using these parameters: 
+- Data sources : Reactome, Go biologoical process, and Wiki pathways
+- Multiple hypothesis testing - Benjamini hochberg
+2. Interpret the results
+- using the 0.05 threshold, in the Overview section, I saw the following number of genes that passed the threshold for each data sources
+   - Go biologoical process: 1478
+   - Reactome: 131
+   - Wiki pathways: 60
+3. Homework questions
+
