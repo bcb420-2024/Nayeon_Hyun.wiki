@@ -100,5 +100,13 @@ Steps:
    - Wiki pathways: Allograft rejection: 88 genes in the geneset with 32 genes from our query
 
 Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+   - I think this list represents the immunoreactive subtype in ovarian cancer as the three top terms, antigen processing and presentation, and Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell, and allograft rejection all correlate to how the cells react to antigen.
 
 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+
+- In the 5-200 gene limit, there were no pathways that had the TFEC gene. However, when I removed the limit, I found the following terms to name a few:
+   - response to stimulus
+   - response to stress
+   - cellular response to stimulus
+   - positive regulation of cellular process
+   - biological regulation
