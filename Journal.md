@@ -70,12 +70,35 @@ For the references, here were my steps:
 
 Steps:
 1. Download the genelist txt file and run the G:Profiler using these parameters: 
-- Data sources : Reactome, Go biologoical process, and Wiki pathways
+- Data sources : Reactome, Go biological process, and Wiki pathways
 - Multiple hypothesis testing - Benjamini hochberg
 2. Interpret the results
 - using the 0.05 threshold, in the Overview section, I saw the following number of genes that passed the threshold for each data sources
-   - Go biologoical process: 1478
+   - Go biological process: 1478
    - Reactome: 131
    - Wiki pathways: 60
 3. Homework questions
+- What is the top term returned in each data source?
+   - Go biological process: immune system process
+   - Reactome: Immune System
+   - Wiki pathways: Allograft rejection
 
+- How many genes are in each of the above genesets returned? 
+   - Go biological process: immune system process: 2776
+   - Reactome: Immune System: 2052
+   - Wiki pathways: Allograft rejection: 88
+
+- How many genes from our query are found in the above genesets?
+   - Go biological process: immune system process: 290
+   - Reactome: Immune System: 222
+   - Wiki pathways: Allograft rejection: 32
+
+- Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+   - This changed the results in the Go biological process and Reactome datasets as the genesets above 250 were filtered out. The Wiki pathways dataset had the same top term returned since the Allograft rejection term lied in between the new size limits. The new results are below: 
+   - Go biological process: antigen processing and presentation: 115 genes in the geneset with 44 genes from our query
+   - Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell: 181 genes in the geneset with 47 genes from our query
+   - Wiki pathways: Allograft rejection: 88 genes in the geneset with 32 genes from our query
+
+Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
