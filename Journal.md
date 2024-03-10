@@ -110,3 +110,5 @@ Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00
    - cellular response to stimulus
    - positive regulation of cellular process
    - biological regulation
+
+# Assignment 2 (Differential Gene expression and Preliminary ORA)
