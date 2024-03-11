@@ -114,4 +114,4 @@ Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00
 # Assignment 2 (Differential Gene expression and Preliminary ORA)
 
 Initial steps:
-After loading normalised gene counts and the processed metadata from assignment 1, I made MDS plots to figure out the factors for my model.
+After loading normalised gene counts and the processed metadata from assignment 1, I used the A1 MDS plots to figure out the factors for my model. The plots showed significant separation between the "patient" and "rescue" samples in each replicate thus I chose to look at the differential gene expression in the empty vector vs the WT-NFACT2 injected samples.
