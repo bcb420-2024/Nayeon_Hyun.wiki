@@ -112,3 +112,6 @@ Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00
    - biological regulation
 
 # Assignment 2 (Differential Gene expression and Preliminary ORA)
+
+Initial steps:
+After loading normalised gene counts and the processed metadata from assignment 1, I made MDS plots to figure out the factors for my model.
