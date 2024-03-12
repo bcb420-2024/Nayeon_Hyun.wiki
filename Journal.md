@@ -119,3 +119,5 @@ After loading normalised gene counts and the processed metadata from assignment 
 I had to split the treatment group into 2 columns in the metadata such that Patient_unstim would have two columns with values, Patient and unstim, respectively.
 
 I chose my model to use both the sample type and the treatment type such that the effect of sample type is corrected for by the differences between the treatment type.
+
+For the heatmap, I had to lower the threshold to p-values < 0.03 in order for the heatmap to load. The size was too large and would cause my session to crash.
