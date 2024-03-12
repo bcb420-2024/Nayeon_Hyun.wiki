@@ -120,4 +120,5 @@ I had to split the treatment group into 2 columns in the metadata such that Pati
 
 I chose my model to use both the sample type and the treatment type such that the effect of sample type is corrected for by the differences between the treatment type.
 
-For the heatmap, I had to lower the threshold to p-values < 0.002 in order for the heatmap to load. The size was too large and would cause my session to crash.
+For the heatmap, I had to set `use_raster = FALSE` in order for the heatmap to load. If not, it would not compile and I would get this error `Error in getFromNamespace(device_info[3], ns = device_info[2])(temp_image) : 
+  unable to open /var/folders/_n/vn3qn7w90z3fdwmcpsskwhlm0000gn/T//RtmpOpdrGk/.heatmap_body_43740d8a90a80c954eef6f5008a9f1a3_1_144e66155206d.png`.
