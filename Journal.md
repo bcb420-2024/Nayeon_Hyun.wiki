@@ -117,3 +117,5 @@ Initial steps:
 After loading normalised gene counts and the processed metadata from assignment 1, I used the A1 MDS plots to figure out the factors for my model. The plots showed significant separation between the "patient" and "rescue" samples in each replicate thus I chose to look at the differential gene expression in the empty vector vs the WT-NFACT2 injected samples.
 
 I had to split the treatment group into 2 columns in the metadata such that Patient_unstim would have two columns with values, Patient and unstim, respectively.
+
+I chose my model to use both the sample type and the treatment type such that the effect of sample type is corrected for by the differences between the treatment type.
