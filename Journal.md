@@ -132,9 +132,8 @@ I have a M1 Macbook so I could not run the docker image with GSEA. Instead I add
 
 Questions: 
  - Explain the reasons for using each of the above parameters.
-   - no IEA is selected, we do not want records that are not reviewed as they may contain low quality and unchecked data. Gene set max and min 
-     are chosen to filter out excessively large genesets and excessively small genesets to retrieve a subset of genesets. Genesets that has a smaller number of genes are more likely in exhibiting a certain 
-     function.
+   - Gene set max and min are chosen to filter out excessively large genesets and excessively small genesets to retrieve a subset of genesets. Genesets that has a smaller number of genes are more likely in exhibiting a certain 
+     function. No IEA is selected because we do not want records that are not reviewed as they may contain low quality and unchecked data.
 
  - What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?
    - Mesenchymal: `HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION`
