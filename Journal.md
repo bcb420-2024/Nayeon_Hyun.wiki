@@ -141,16 +141,16 @@ Questions:
    - Immunoreactive: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
  - For each of the genesets answer the below questions:
    1. What is its pvalue, ES, NES and FDR associated with it.
-     - Mesenchymal
-       - P-value: 0.000
-       - ES: 0.86 
-       - NES: 2.54 
-       - FDR: 0.000
-     - Immunoreactive  
-       - P-value: 0.000 
-       - ES: -0.86 
-       - NES: -2.86 
-       - FDR: 0.000
+      - Mesenchymal
+         - P-value: 0.000
+         - ES: 0.86 
+         - NES: 2.54 
+         - FDR: 0.000
+      - Immunoreactive  
+         - P-value: 0.000 
+         - ES: -0.86 
+         - NES: -2.86 
+         - FDR: 0.000
  
    2. How many genes in its leading edge?
       - In its leading edge, mesenchymal has 82 genes and immunoreactive has 58 genes.
