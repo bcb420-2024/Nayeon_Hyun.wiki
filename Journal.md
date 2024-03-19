@@ -125,3 +125,36 @@ I chose my model to use both the sample type and the treatment type such that th
 
 For the heatmap, I had to set `use_raster = FALSE` in order for the heatmap to load. If not, it would not compile and I would get this error `Error in getFromNamespace(device_info[3], ns = device_info[2])(temp_image) : 
   unable to open /var/folders/_n/vn3qn7w90z3fdwmcpsskwhlm0000gn/T//RtmpOpdrGk/.heatmap_body_43740d8a90a80c954eef6f5008a9f1a3_1_144e66155206d.png`.
+
+# Homework Assignment (GSEA)
+
+I have a M1 Macbook so I could not run the docker image with GSEA. Instead I added GSEA locally.
+
+Questions: 
+ - Explain the reasons for using each of the above parameters.
+   - no IEA is selected, we do not want records that are not reviewed as they may contain low quality and unchecked data. Gene set max and min 
+     are chosen to filter out for a subset of genesets. Genesets that has a smaller number of genes are more likely in exhibiting a certain 
+     function.
+
+ - What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?
+   - Mesenchymal: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+   - Immunoreactive: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+ - For each of the genesets answer the below questions:
+   1. What is its pvalue, ES, NES and FDR associated with it.
+     - Mesenchymal
+       - P-value: 0.000
+       - ES: 0.86 
+       - NES: 2.54 
+       - FDR: 0.000
+     - Immunoreactive  
+       - P-value: 0.000 
+       - ES: -0.86 
+       - NES: -2.86 
+       - FDR: 0.000
+ 
+   2. How many genes in its leading edge?
+      - In its leading edge, mesenchymal has 82 genes and immunoreactive has 58 genes.
+
+   3. What is the top gene associated with this geneset.
+      - Mesenchymal: FBN1 
+      - Immunoreactive: GBP4
