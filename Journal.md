@@ -168,10 +168,23 @@ To start, I had to save the QLF hits table from Assignment 2 into a .rds file to
 After creating the rank file, I went to the Bader Lab website to download the GMT file. The GMT file used for my GSEA analysis was `Human_GOBP_AllPathways_no_GO_iea_April_02_2023_symbol.gmt`. After running GSEA, I screenshotted the results and added them into the notebook by adding screenshots into the `assets/` directory.
 
 For Cytoscape, these were the files I used:
+
+The parameters for IL1B:
 - analysis type: GSEA
 - enrichments pos: gsea_report_for_na_pos_1711870096598.tsv
 - enrichments neg: gsea_report_for_na_neg_1711870096598.tsv
 - gmt: Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt
 - ranks: gsea_report_for_na_neg_1711870096598/ranked_gene_list_na_pos_versus_na_neg_1711507004463.tsv
-- expressions: IL1BRank.rnk (PMAIonoRank.rnk for the PMAIono map)
+- expressions: IL1BRank.rnk 
 - FDR: 0.1
+
+The parameters for PMAIono:
+- analysis type: GSEA
+- enrichments pos: gsea_report_for_na_pos_1711873264251.tsv
+- enrichments neg: gsea_report_for_na_pos_1711873264251.tsv
+- gmt: Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt
+- ranks: ranked_gene_list_na_pos_versus_na_neg_1711873264251.tsv
+- expressions: PMAIonoRank.rnk
+- FDR: 0.01
+
+Note I had to derease the FDR in PMAIono to 0.01 because there were too many nodes and the picture was very unclear.
