@@ -159,3 +159,5 @@ Questions:
       - Immunoreactive: GBP4
 
 # Assignment 3 (Data set Pathway and Network Analysis)
+
+To start, I had to save the QLF hits table from Assignment 2 into a .rds file to use in this assignment to create the rank file.
