@@ -173,5 +173,5 @@ For Cytoscape, these were the files I used:
 - enrichments neg: gsea_report_for_na_neg_1711870096598.tsv
 - gmt: Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt
 - ranks: gsea_report_for_na_neg_1711870096598/ranked_gene_list_na_pos_versus_na_neg_1711507004463.tsv
-- expressions: IL1B_allgenes.rnk
+- expressions: IL1BRank.rnk (PMAIonoRank.rnk for the PMAIono map)
 - FDR: 0.9
