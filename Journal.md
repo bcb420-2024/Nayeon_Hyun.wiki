@@ -160,4 +160,9 @@ Questions:
 
 # Assignment 3 (Data set Pathway and Network Analysis)
 
+Notes that didn't go into my notebook. But inside steps/thoughts I took/had.
+
+Initial steps:
 To start, I had to save the QLF hits table from Assignment 2 into a .rds file to use in this assignment to create the rank file.
+
+After creating the rank file, I went to the Bader Lab website to download the GMT file. The GMT file used for my GSEA analysis was `Human_GOBP_AllPathways_no_GO_iea_April_02_2023_symbol.gmt`. After running GSEA, I screenshotted the results and added them into the notebook by adding screenshots into the `assets/` directory.
