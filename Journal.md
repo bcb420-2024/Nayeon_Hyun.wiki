@@ -1,6 +1,6 @@
 Nayeon's BCB420 Course Journal
 
-Table of Contents
+# Table of Contents
 
 [General Course Prep](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#general-course-prep) 
 
