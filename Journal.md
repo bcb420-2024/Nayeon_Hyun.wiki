@@ -1,12 +1,19 @@
 Nayeon's BCB420 Course Journal
 
 Table of Contents
+
 [General Course Prep](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#general-course-prep) 
+
 [R Basics](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#r-basics)
+
 [Assignment 1 (Dataset Selection)](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#assignment-1-dataset-selection)
+
 [Homework assignment (Journal entry) - G:Profiler](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#homework-assignment-journal-entry---gprofiler)
+
 [Assignment 2 (Differential Gene expression and Preliminary ORA)](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#assignment-2-differential-gene-expression-and-preliminary-ora)
+
 [Homework Assignment (GSEA)](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#homework-assignment-gsea)
+
 [Assignment 3 (Data set Pathway and Network Analysis)](https://github.com/bcb420-2024/Nayeon_Hyun/wiki/Journal#assignment-3-data-set-pathway-and-network-analysis)
 
 # General Course Prep
