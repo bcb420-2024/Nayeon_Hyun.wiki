@@ -1,5 +1,8 @@
 Nayeon's BCB420 Course Journal
 
+Table of Contents
+
+
 # General Course Prep
 
 Steps I took to set up my wiki and course journal
