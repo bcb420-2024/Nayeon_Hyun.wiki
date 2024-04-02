@@ -206,3 +206,5 @@ The parameters for PMAIono:
 Note I had to derease the FDR in PMAIono to 0.01 because there were too many nodes and the picture was very unclear.
 
 For references, I searched for the papers related to Cytoscape, EnrichmentMap, and AutoAnnotate to get its titles to search on Google Scholar for their BibTex.
+
+All the figures are submitted into the `assets` directory
